@@ -56,7 +56,7 @@ class Produto {
 		}
 	}
 	
-	public float setPVenda () {
+	public float getPVenda () {
 		return pVenda;
 	}
 		
